@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@djgrant/postgres-migrations": "4.1.0-rc.1",
-    "@simplewebauthn/server": "^9.0.3",
+    "@simplewebauthn/server": "^13.3.2",
     "axios": "^1.18.0",
     "bcryptjs": "^2.4.3",
     "compare-urls": "^2.0.0",
